@@ -1,0 +1,288 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    line-height:1.4;
+    font-weight:300;
+    font-family: 'Roboto', sans-serif;
+}
+
+button{
+    padding:10px 15px;
+    border:none;
+    transition:0.2s ease-in-out;
+}
+button:hover{
+    opacity:0.8;
+    transition:0.2s ease-in-out;
+}
+
+/* Navigation */
+
+nav{
+    box-shadow:0 2px 4px rgba(1,1,1,0.05);
+    position:sticky;
+    top:0;
+    margin-bottom:32px;
+    background-color:#fff;
+    padding:10px;
+    z-index:50;
+}
+.navigation{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.container{
+    max-width:1200px;
+    margin:0 auto;
+}
+
+.bar_icon{
+    font-size:32px;
+}
+
+/* Hero Section */
+.hero{
+    display:flex;
+    gap:100px;
+    justify-content:center;
+    
+    flex- direction: row
+}
+
+.hero_content{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.tag{
+    background-color:#149f39;
+    padding: 5px 10px;
+    color:#fff;
+    align-self:flex-start;
+}
+
+.hero_content h1{
+    font-size:72px;
+    line-height:1.2;
+    font-weight:700;
+}
+
+.explore_btn{
+    background-color:#ffc066;
+    align-self:flex-start;
+}
+
+/* Features */
+
+.features{
+    margin-top:100px;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    gap:20px;
+    margin-bottom:50px;
+}
+
+.feature{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:20px;
+    padding:20px;
+    transition:0.2s ease-in-out;
+}
+.feature img{
+    width:72px;
+}
+
+.feature:hover{
+    transition:0.2s ease-in-out;
+    box-shadow:5px 5px 5px rgba(1,1,1,0.05);
+}
+
+.divider{
+    border:1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Menu Section */
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+    margin:50px 0;
+    align-items:center;
+}
+
+.menu.tag{
+    align-self:center;
+}
+
+.grid_image{
+    border-radius:10px;
+    transition:0.2s ease-in-out;
+    width:100%;
+    height:100%;
+}
+
+.grid_image:hover{
+    transform:scale(1.05);
+    transition:0.2s ease-in-out;
+}
+
+.grid{
+    display:grid;
+    gap:10px;
+    grid-template-areas:"I1 I1 I2 I3" 
+                        "I1 I1 I2 I7"
+                        "I4 I5 I6 I7";
+
+}
+
+.item1{
+    grid-area:I1;
+}
+.item2{
+    grid-area:I2;
+}
+.item3{
+    grid-area:I3;
+}
+.item4{
+    grid-area:I4;
+}
+.item5{
+    grid-area:I5;
+}
+.item6{
+    grid-area:I6;
+}
+.item7{
+    grid-area:I7;
+}
+
+/* 1. Main Footer Wrapper */
+footer {
+    background-color: hsl(145, 18%, 58%); /* Sleek dark theme - change to your preference */
+    color: #ffffff;
+    padding: 60px 0;
+    font-family: bold sans-serif;
+    width: 100%;
+}
+
+/* 2. Container Layout Line (Side-by-Side) */
+.footer_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; /* Spreads the 3 blocks evenly across the screen */
+    align-items: flex-start; /* Aligns all blocks neatly at the top */
+    gap: 40px;
+}
+
+/* 3. Logo Styles */
+.footer_logo img {
+    max-width: 150px; /* Prevents the logo from being overly huge */
+    height: auto;
+}
+
+/* 4. Quick Links Stack (Vertical List) */
+.link_lists {
+    display: flex;
+    flex-direction: column; /* Stacks links vertically */
+    gap: 12px;
+}
+
+.link_lists h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.link_lists a {
+    color: #281f1f;
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+}
+
+.link_lists a:hover {
+    color: #0e5f2b; /* Accent color on hover */
+}
+
+/* 5. Social Icons (Horizontal Row) */
+.footer_socials {
+    display: flex;
+    flex-direction: row; /* Placed side-by-side left-to-right */
+    gap: 15px;
+}
+
+.footer_socials a {
+    color: #ffffff;
+    background-color: #8d5e7b;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%; /* Makes circular icon buttons */
+    display: flex;
+    justify-content: center; /* Centers icon horizontally */
+    align-items: center; /* Centers icon vertically */
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.footer_socials a:hover {
+    background-color: #ea0d0d;
+    transform: translateY(3px); /* Subtle hover lift effect */
+}
+
+/* 6. Responsive Fix for Mobile Screens */
+@media (max-width: 768px) {
+    .footer_container {
+        flex-direction: column; /* Stacks all 3 main footer chunks on mobile */
+        align-items: center;
+        text-align: center;
+        gap: 35px;
+    }
+}
+
+
+@media (max-width:768px){
+    .hero{
+        flex-direction:column;
+    }
+    .hero_image{
+        display:flex;
+        justify-content:center;
+    }
+    .hero_image{
+        width:80%;
+    }
+    .hero_content{
+        gap:10px;
+        padding: 10px;  
+    }
+    .hero_content h1{
+        font-size:32px;
+        line-height:1.2;
+    }
+    .features{
+        flex-direction: column;
+    }
+    .feature{
+        flex-direction: column;
+    }
+    .grid{
+        padding:10px;
+    }
+    .grid_image{
+        border-radius:0px;
+    }
+}
